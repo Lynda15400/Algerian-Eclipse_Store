@@ -1,0 +1,16 @@
+SITE ECLIPSE STORE ALGERIA - PRET POUR GITHUB
+
+1) index.html
+   C'est le site complet dans UN SEUL fichier. Les photos et la video sont ecrites
+   sous forme de code a l'interieur (les tres longues lignes). Rien d'autre a envoyer.
+   -> C'est ce fichier qu'il faut mettre sur GitHub (a la racine du depot).
+
+2) version-apprentissage (dossier)
+   Le meme site en plusieurs fichiers (HTML, CSS, JavaScript, images),
+   facile a lire pour apprendre. Pas obligatoire pour publier.
+
+A modifier avant de publier (Ctrl+F dans VS Code) :
+ - 213XXXXXXXXX  -> votre numero WhatsApp (format 213550000000)
+ - tiers         -> prix detail / gros / super gros
+ - delivery      -> frais de livraison
+ - [E-MAIL] et [VILLE] -> vos coordonnees
